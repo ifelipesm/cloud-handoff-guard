@@ -1,0 +1,27 @@
+{
+  "description": "5h usage monitor: writes bridge file after every tool (PostToolUse) and gates tools when threshold is reached (PreToolUse).",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/bridge-writer.mjs\"",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/gate.mjs\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

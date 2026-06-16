@@ -1,0 +1,7 @@
+{
+  "name": "handoff-guard",
+  "version": "0.1.0",
+  "description": "Monitors 5-hour usage window and prepares handoff to Codex when threshold is approached.",
+  "author": "@ifelipesm",
+  "license": "MIT"
+}

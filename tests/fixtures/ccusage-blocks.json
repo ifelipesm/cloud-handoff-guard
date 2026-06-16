@@ -1,0 +1,49 @@
+{
+  "blocks": [
+    {
+      "id": "2026-06-12T08:00:00.000Z",
+      "isActive": false,
+      "isGap": false,
+      "startTime": "2026-06-12T08:00:00.000Z",
+      "endTime": "2026-06-12T13:00:00.000Z",
+      "totalTokens": 25182267,
+      "tokenCounts": { "inputTokens": 12000, "outputTokens": 90000, "cacheCreationInputTokens": 980000, "cacheReadInputTokens": 24100267 }
+    },
+    {
+      "id": "2026-06-13T08:00:00.000Z",
+      "isActive": false,
+      "isGap": false,
+      "startTime": "2026-06-13T08:00:00.000Z",
+      "endTime": "2026-06-13T13:00:00.000Z",
+      "totalTokens": 19540712,
+      "tokenCounts": { "inputTokens": 9000, "outputTokens": 70000, "cacheCreationInputTokens": 800000, "cacheReadInputTokens": 18661712 }
+    },
+    {
+      "id": "2026-06-13T13:00:00.000Z",
+      "isActive": false,
+      "isGap": true,
+      "startTime": "2026-06-13T13:00:00.000Z",
+      "endTime": "2026-06-14T18:00:00.000Z",
+      "totalTokens": 0
+    },
+    {
+      "id": "2026-06-14T18:00:00.000Z",
+      "isActive": false,
+      "isGap": false,
+      "startTime": "2026-06-14T18:00:00.000Z",
+      "endTime": "2026-06-14T19:00:00.000Z",
+      "totalTokens": 15592780,
+      "tokenCounts": { "inputTokens": 7000, "outputTokens": 60000, "cacheCreationInputTokens": 700000, "cacheReadInputTokens": 14825780 }
+    },
+    {
+      "id": "2026-06-14T19:00:00.000Z",
+      "isActive": true,
+      "isGap": false,
+      "startTime": "2026-06-14T19:00:00.000Z",
+      "endTime": "2026-06-15T00:00:00.000Z",
+      "totalTokens": 10728961,
+      "tokenCounts": { "inputTokens": 4938, "outputTokens": 89844, "cacheCreationInputTokens": 965190, "cacheReadInputTokens": 9668989 },
+      "projection": { "remainingMinutes": 196, "totalCost": 48.58, "totalTokens": 43686454 }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "cloud-handoff-guard",
+  "version": "0.1.0",
+  "description": "Claude Code plugin that monitors 5-hour usage window and prepares handoff when threshold is approached.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": ["claude-code", "plugin", "handoff", "context-window", "ccusage"],
+  "author": "@ifelipesm",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "ccusage": ">=20"
+  },
+  "peerDependenciesMeta": {
+    "ccusage": {
+      "optional": false
+    }
+  }
+}
